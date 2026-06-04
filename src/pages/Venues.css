@@ -1,0 +1,182 @@
+.venues-container {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.venues-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 8px;
+}
+
+.venues-header-row h1 {
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+}
+
+.venues-details-grid {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr;
+  gap: 24px;
+}
+
+.venues-scroll-wrap {
+  margin-top: 16px;
+  max-height: 520px;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+.venue-status-item {
+  background: rgba(255,255,255,0.02);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.venue-item-info {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.venue-icon-box {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  background: rgba(102,252,241,0.08);
+  border: 1px solid rgba(102,252,241,0.15);
+  color: var(--accent-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.venue-item-info h4 {
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.venue-meta-text {
+  font-size: 11px;
+  color: var(--text-secondary);
+  display: block;
+  margin-top: 4px;
+}
+
+.venue-bookings-summary {
+  border-top: 1px dashed var(--border-color);
+  padding-top: 12px;
+}
+
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 10px;
+  font-weight: 700;
+  padding: 4px 8px;
+  border-radius: 4px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.status-badge.green {
+  background: rgba(46, 204, 113, 0.08);
+  color: var(--success);
+  border: 1px solid rgba(46, 204, 113, 0.15);
+}
+
+.status-badge.orange {
+  background: rgba(230, 126, 34, 0.08);
+  color: #e67e22;
+  border: 1px solid rgba(230, 126, 34, 0.15);
+}
+
+.booked-slots-mini {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.mini-slot-log {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 11px;
+  padding: 8px 12px;
+  background: rgba(0,0,0,0.15);
+  border-radius: 6px;
+}
+
+.mini-slot-log strong {
+  color: var(--text-primary);
+}
+
+.mini-slot-log span {
+  color: var(--accent-color);
+}
+
+.conflict-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.simulation-result {
+  margin-top: 20px;
+  padding: 14px 16px;
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.simulation-result.failed {
+  border-color: rgba(255,110,110,0.25);
+  background: rgba(255,110,110,0.03);
+}
+
+.simulation-result.passed {
+  border-color: rgba(102,252,241,0.25);
+  background: rgba(102,252,241,0.03);
+}
+
+.simulation-result h5 {
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.simulation-result.failed h5 {
+  color: var(--danger);
+}
+
+.simulation-result.passed h5 {
+  color: var(--accent-color);
+}
+
+.simulation-result p {
+  font-size: 11px;
+  color: var(--text-secondary);
+  line-height: 1.4;
+}
+
+@media (max-width: 1024px) {
+  .venues-details-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.venues-list-card, .conflict-checker-card {
+  padding: 24px;
+}

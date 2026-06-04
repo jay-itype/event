@@ -1,0 +1,185 @@
+.attendees-roster-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.roster-event-card {
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.roster-card-header {
+  width: 100%;
+  background: none;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 24px;
+  cursor: pointer;
+  text-align: left;
+  transition: background 0.2s;
+  -webkit-app-region: no-drag;
+}
+
+.roster-card-header:hover {
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.roster-header-info h3 {
+  font-size: 16px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.roster-header-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  color: var(--text-secondary);
+}
+
+.attendees-count-badge {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--accent-color);
+  background: rgba(102, 252, 241, 0.08);
+  border: 1px solid rgba(102, 252, 241, 0.15);
+  padding: 4px 10px;
+  border-radius: 20px;
+}
+
+.roster-body {
+  border-top: 1px solid var(--border-color);
+  background: rgba(0, 0, 0, 0.15);
+}
+
+/* Attendees Table */
+.table-responsive {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.attendees-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 13px;
+}
+
+.attendees-table th {
+  padding: 14px 20px;
+  color: var(--text-secondary);
+  font-weight: 600;
+  border-bottom: 1px solid var(--border-color);
+  background: rgba(255,255,255,0.01);
+}
+
+.attendees-table td {
+  padding: 14px 20px;
+  border-bottom: 1px solid var(--border-color);
+  color: var(--text-primary);
+  vertical-align: middle;
+}
+
+.attendees-table tr:last-child td {
+  border-bottom: none;
+}
+
+.td-name {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.attendee-avatar-mini {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--accent-dark), var(--accent-color));
+  color: var(--bg-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 9px;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+
+.table-meta-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--text-secondary);
+}
+
+.table-meta-item svg {
+  opacity: 0.6;
+}
+
+.notes-text {
+  max-width: 180px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  cursor: help;
+}
+
+.btn-remove-attendee {
+  background: none;
+  border: 1px solid rgba(255, 75, 75, 0.25);
+  color: var(--danger);
+  padding: 5px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+  transition: all 0.2s;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.btn-remove-attendee:hover {
+  background: rgba(255, 75, 75, 0.1);
+  border-color: var(--danger);
+}
+
+.checkin-status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: none;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: all 0.2s;
+  background: none;
+}
+
+.checkin-status-badge.pending {
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--text-secondary);
+  border: 1px solid var(--border-color);
+}
+
+.checkin-status-badge.pending:hover {
+  background: rgba(102, 252, 241, 0.08);
+  color: var(--accent-color);
+  border-color: var(--accent-color);
+}
+
+.checkin-status-badge.checked {
+  background: rgba(102, 252, 241, 0.1);
+  color: var(--accent-color);
+  border: 1px solid rgba(102, 252, 241, 0.25);
+}
+
+.checkin-status-badge.checked:hover {
+  background: rgba(255, 110, 110, 0.1);
+  color: var(--danger);
+  border-color: rgba(255, 110, 110, 0.25);
+}
